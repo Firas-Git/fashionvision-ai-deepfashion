@@ -1,0 +1,15 @@
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ipython/
+data/fashion_mnist/
+data/deepfashion/
+data/raw/
+models/*.pt
+models/deepfashion/*.pt
+results/figures/*.png
+results/metrics/*.json
+results/predictions/*
+results/deepfashion/

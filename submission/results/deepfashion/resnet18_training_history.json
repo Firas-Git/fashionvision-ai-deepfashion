@@ -1,0 +1,65 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 1.4479183165225806,
+      "category_loss": 1.4292288532978277,
+      "attribute_loss": 0.018689462913166626,
+      "category_accuracy": 0.5681620479681869,
+      "category_macro_f1": 0.182059460657859,
+      "attribute_micro_f1": 0.01032999470357778,
+      "attribute_macro_f1": 0.00107684190814338
+    },
+    "validation": {
+      "loss": 1.2451481652379035,
+      "category_loss": 1.2283696085333824,
+      "attribute_loss": 0.016778555741906166,
+      "category_accuracy": 0.625775,
+      "category_macro_f1": 0.23496311613896548,
+      "attribute_micro_f1": 0.023383606363649792,
+      "attribute_macro_f1": 0.0019409703981108403
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 1.159490324775692,
+      "category_loss": 1.1429285277294583,
+      "attribute_loss": 0.016561796655172885,
+      "category_accuracy": 0.6506629321964229,
+      "category_macro_f1": 0.25172963508185686,
+      "attribute_micro_f1": 0.028413212816196427,
+      "attribute_macro_f1": 0.002274244625876173
+    },
+    "validation": {
+      "loss": 1.1603739125132562,
+      "category_loss": 1.144003597319126,
+      "attribute_loss": 0.01637031481489539,
+      "category_accuracy": 0.653025,
+      "category_macro_f1": 0.2636769737570378,
+      "attribute_micro_f1": 0.03817143688402371,
+      "attribute_macro_f1": 0.00353191621477676
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 1.0523123376950259,
+      "category_loss": 1.0360725164451057,
+      "attribute_loss": 0.016239821172671216,
+      "category_accuracy": 0.6817065126994293,
+      "category_macro_f1": 0.28892723433585765,
+      "attribute_micro_f1": 0.03680732475218886,
+      "attribute_macro_f1": 0.003376968924769436
+    },
+    "validation": {
+      "loss": 1.077729245325923,
+      "category_loss": 1.061642392539978,
+      "attribute_loss": 0.016086852713674306,
+      "category_accuracy": 0.67565,
+      "category_macro_f1": 0.290398669579177,
+      "attribute_micro_f1": 0.039870642562675716,
+      "attribute_macro_f1": 0.004475612828014406
+    }
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "models/deepfashion/cnn_best.pt": {
+    "sha256": "bd8525960c7766b1f956d2785fd07f0dacd5500c968eaa5ca51640c914eafbd3",
+    "size": 947319
+  },
+  "models/deepfashion/mlp_best.pt": {
+    "sha256": "183e48359b118d6568af92af97587c7a94c53e7159970d8361031c17f40b916a",
+    "size": 3202907
+  },
+  "models/deepfashion/mlp_interrupted_epoch1_best.pt": {
+    "sha256": "12ef2d3e0ea79450c6accd69a74c6a19c3eacb7c2d90630099a1ee55891a5524",
+    "size": 3202907
+  },
+  "models/deepfashion/pilot_resnet18_best.pt": {
+    "sha256": "871d8a86a4b3ee010adb648459e184ad37eee7a2a29262db9c1d579b153497f1",
+    "size": 46964895
+  },
+  "models/deepfashion/pilot_resnet18_v2_best.pt": {
+    "sha256": "8505644fe7c25a621139dab031da45a51ced8249d2cc7f9a1381edbe891b989c",
+    "size": 46965349
+  },
+  "models/deepfashion/resnet18_best.pt": {
+    "sha256": "b46a7cf0a0307168a28d07f0fb69ead2ad5e707f075f36db223382f13d6ee5a0",
+    "size": 46964115
+  },
+  "results/deepfashion/cnn_test_metrics.json": {
+    "sha256": "5b1c33de3e989938847e5d16710a0e02aa898ec206667d14b2b5905b74c95496",
+    "size": 513
+  },
+  "results/deepfashion/cnn_training_history.json": {
+    "sha256": "15d03f5a0c2e8db13f1743cbe1a09ca256cd52d262c386b1b4bfbb2c548eaa65",
+    "size": 2152
+  },
+  "results/deepfashion/mlp_test_metrics.json": {
+    "sha256": "b4951243f684248cbe093a35aaa681ce966f2ce237579b546a904dd7e792b6c5",
+    "size": 511
+  },
+  "results/deepfashion/mlp_training_history.json": {
+    "sha256": "7e10c67a622033dc14811cca0a8e8100d36299de4905d1856344f2191edfd99b",
+    "size": 2157
+  },
+  "results/deepfashion/pilot_resnet18_test_metrics.json": {
+    "sha256": "f125924a150d0ee7010a5954e015abc0409b61cb7afc3584f8b77a45e00087e8",
+    "size": 386
+  },
+  "results/deepfashion/pilot_resnet18_training_history.json": {
+    "sha256": "30471138b4b1bac498c8cfacea137ba7137434441eb8a8dcaf461d0dce482c9a",
+    "size": 638
+  },
+  "results/deepfashion/pilot_resnet18_v2_test_metrics.json": {
+    "sha256": "9ed71ca50752042d279e9d7c2c8a096bcc763ef42372482627fae83e00504875",
+    "size": 390
+  },
+  "results/deepfashion/pilot_resnet18_v2_training_history.json": {
+    "sha256": "13297795b29b48c15a798c3d0bae72ea57ed7394b113e73a1bda866b3f6da1ed",
+    "size": 687
+  },
+  "results/deepfashion/resnet18_test_metrics.json": {
+    "sha256": "bf17945a6c0a54108d2573b82c7dd8378418485c0be1bc5f99b6f743ff0604d6",
+    "size": 520
+  },
+  "results/deepfashion/resnet18_training_history.json": {
+    "sha256": "1eab236f05f4e8c0f3a1cec0c1391fc7902d77890b211d7440f53f66928b7bbd",
+    "size": 2142
+  }
+}

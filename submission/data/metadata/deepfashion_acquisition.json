@@ -1,0 +1,148 @@
+{
+  "status": "official_full_coarse_resources_supplied_verified_and_evaluated",
+  "checked_date": "2026-12-14",
+  "official_source": "https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion/AttributePrediction.html",
+  "resource_access": {
+    "official_page_download_links": "Every download icon currently points to the same Google Drive root folder URL; no item-specific direct zip or text-file links are published in the page HTML.",
+    "google_drive_root_folder": {
+      "url": "https://drive.google.com/drive/folders/0B7EVK8r0v71pQ2FuZ0k0QnhBQnc?resourcekey=0-NWldFxSChFuCpK4nzAIGsg&usp=sharing",
+      "direct_page_http": 200,
+      "listing": "Page HTML exposed the Category and Attribute Prediction Benchmark child folder."
+    },
+    "google_drive_gdown_listing": {
+      "status": 401,
+      "scope": "gdown 6.5.2 folder-listing endpoint for the root and benchmark folder; not the official web folder page or a dataset file download"
+    },
+    "google_drive_readme_file": {
+      "filename": "README.txt",
+      "file_id": "0B7EVK8r0v71pdERsaTdrbS1VbzA",
+      "keyed_direct_download_http": 200,
+      "content_type": "application/octet-stream",
+      "size_bytes": 7580,
+      "gdown_result": "Too many users have viewed or downloaded this file recently",
+      "note": "Small README response was verified in memory; no project file was written."
+    },
+    "google_drive_dataset_assets": "No image or coarse annotation archive was acquired during the earlier anonymous access investigation; the user later manually supplied the official files, now CRC-verified and installed as recorded in supplied_resources.",
+    "baidu_official_share": {
+      "url": "https://pan.baidu.com/s/1PwJq0U2UPBWKkZvOR2lefQ",
+      "share_page_http": 200,
+      "listing_api_response": "HTTP 200 JSON: errno 9019, errmsg need verify; verification was not bypassed"
+    }
+  },
+  "available_partial_annotations": {
+    "path": "data/raw/Anno_fine/Anno_fine",
+    "split_rows": {
+      "train": 14000,
+      "val": 2000,
+      "test": 4000
+    },
+    "categories": 50,
+    "attributes": 26,
+    "image_level_attribute_file_path_prefix": "img_highres_subset/",
+    "usage": "retained as partial official annotation metadata; not used as the full coarse-attribute benchmark"
+  },
+  "manual_action": "None required for data access; supplied official files are installed and validated.",
+  "implementation_note": "src/deepfashion.py reads official full list_category_cloth.txt, list_attr_cloth.txt, list_category_img.txt, list_attr_img.txt, list_bbox.txt, and list_eval_partition.txt; all partition paths resolve.",
+  "training_or_metrics": {
+    "protocol": "All three trained from scratch for 3 epochs, seed 42, batch size 32, full official train/validation splits, CUDA RTX 3050; validation loss checkpoint selection; full official 40,000-row test split evaluated once.",
+    "metrics": {
+      "mlp": {
+        "loss": 1.6855121662139894,
+        "category_loss": 1.6662393802881241,
+        "attribute_loss": 0.019272788321971893,
+        "category_accuracy": 0.5035,
+        "category_macro_f1": 0.15315012721958918,
+        "attribute_micro_f1": 0.007262414752905341,
+        "attribute_macro_f1": 0.001031254468087607,
+        "model": "mlp",
+        "run_name": "mlp",
+        "checkpoint_epoch": 3,
+        "test_split": "official DeepFashion test partition",
+        "test_samples": 40000,
+        "device": "cuda",
+        "category_count": 50,
+        "attribute_count": 1000
+      },
+      "cnn": {
+        "loss": 1.9842813135147095,
+        "category_loss": 1.9668052538871765,
+        "attribute_loss": 0.017476058641076087,
+        "category_accuracy": 0.42415,
+        "category_macro_f1": 0.08016094733848357,
+        "attribute_micro_f1": 0.009621139573856834,
+        "attribute_macro_f1": 0.0005656393375354965,
+        "model": "cnn",
+        "run_name": "cnn",
+        "checkpoint_epoch": 3,
+        "test_split": "official DeepFashion test partition",
+        "test_samples": 40000,
+        "device": "cuda",
+        "category_count": 50,
+        "attribute_count": 1000
+      },
+      "resnet18": {
+        "loss": 1.0994288632631302,
+        "category_loss": 1.0832868269443512,
+        "attribute_loss": 0.016142037300765515,
+        "category_accuracy": 0.67155,
+        "category_macro_f1": 0.2749225195235087,
+        "attribute_micro_f1": 0.03865736513386172,
+        "attribute_macro_f1": 0.004403640001745312,
+        "model": "resnet18",
+        "run_name": "resnet18",
+        "checkpoint_epoch": 3,
+        "test_split": "official DeepFashion test partition",
+        "test_samples": 40000,
+        "device": "cuda",
+        "category_count": 50,
+        "attribute_count": 1000
+      }
+    },
+    "limitations": "Preliminary three-epoch results, not converged; attribute macro-F1 remains low and category performance is uneven."
+  },
+  "supplied_resources": {
+    "image_archive": {
+      "path": "data/raw/DeepFashion/img.zip",
+      "size_bytes": 2681199362,
+      "zip_crc_test": "passed",
+      "members": 294852,
+      "jpeg_members": 289229
+    },
+    "coarse_annotation_archive": {
+      "path": "data/raw/DeepFashion/Anno_coarse.zip",
+      "size_bytes": 17362434,
+      "zip_crc_test": "passed",
+      "members": 6
+    },
+    "partition_file": {
+      "path": "data/raw/DeepFashion/list_eval_partition.txt",
+      "size_bytes": 22150149,
+      "declared_rows": 289222
+    },
+    "extracted_annotations": "data/raw/DeepFashion/Anno_coarse/",
+    "extracted_images": "data/deepfashion/"
+  },
+  "dataset_validation": {
+    "partition_rows": 289222,
+    "splits": {
+      "train": 209222,
+      "val": 40000,
+      "test": 40000
+    },
+    "category_count": 50,
+    "attribute_count": 1000,
+    "category_annotation_rows": 289222,
+    "attribute_annotation_rows": 289222,
+    "bounding_box_rows": 289222,
+    "attribute_encoding_counts": {
+      "-1": 288260990,
+      "1": 961010,
+      "0": 0
+    },
+    "missing_partition_images": 0,
+    "unpartitioned_jpegs_excluded": 7,
+    "windows_case_collisions_preserved_with_aliases": 10,
+    "path_override_manifest": "data/raw/DeepFashion/windows_path_overrides.json",
+    "fine_20k_package_used": false
+  }
+}

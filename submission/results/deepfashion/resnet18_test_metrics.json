@@ -1,0 +1,17 @@
+{
+  "loss": 1.0994288632631302,
+  "category_loss": 1.0832868269443512,
+  "attribute_loss": 0.016142037300765515,
+  "category_accuracy": 0.67155,
+  "category_macro_f1": 0.2749225195235087,
+  "attribute_micro_f1": 0.03865736513386172,
+  "attribute_macro_f1": 0.004403640001745312,
+  "model": "resnet18",
+  "run_name": "resnet18",
+  "checkpoint_epoch": 3,
+  "test_split": "official DeepFashion test partition",
+  "test_samples": 40000,
+  "device": "cuda",
+  "category_count": 50,
+  "attribute_count": 1000
+}

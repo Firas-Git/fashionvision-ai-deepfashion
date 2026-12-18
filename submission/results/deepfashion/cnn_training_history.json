@@ -1,0 +1,65 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 2.42983793032453,
+      "category_loss": 2.4023587275485365,
+      "attribute_loss": 0.027479203750004337,
+      "category_accuracy": 0.322375276022598,
+      "category_macro_f1": 0.04192045377603138,
+      "attribute_micro_f1": 0.003821769910958925,
+      "attribute_macro_f1": 0.0011450930843694977
+    },
+    "validation": {
+      "loss": 2.2398555224657057,
+      "category_loss": 2.221677086520195,
+      "attribute_loss": 0.018178436190634965,
+      "category_accuracy": 0.3615,
+      "category_macro_f1": 0.055318080753890796,
+      "attribute_micro_f1": 0.00702090553214422,
+      "attribute_macro_f1": 0.00035584097045108246
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 2.1737474696386023,
+      "category_loss": 2.155457592449452,
+      "attribute_loss": 0.018289876812876776,
+      "category_accuracy": 0.37970672300236114,
+      "category_macro_f1": 0.06882026736766189,
+      "attribute_micro_f1": 0.007531319947169628,
+      "attribute_macro_f1": 0.00037960554125565963
+    },
+    "validation": {
+      "loss": 2.14457197804451,
+      "category_loss": 2.1268647167682646,
+      "attribute_loss": 0.017707262360304593,
+      "category_accuracy": 0.3934,
+      "category_macro_f1": 0.08085043383865254,
+      "attribute_micro_f1": 0.005384811531596394,
+      "attribute_macro_f1": 0.00033427846810580913
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 2.06629329907337,
+      "category_loss": 2.0482693835468333,
+      "attribute_loss": 0.01802391635280716,
+      "category_accuracy": 0.40372427373794345,
+      "category_macro_f1": 0.08109992980411412,
+      "attribute_micro_f1": 0.009373595809183621,
+      "attribute_macro_f1": 0.0005009627479857346
+    },
+    "validation": {
+      "loss": 1.9740383614301682,
+      "category_loss": 1.9565622400760652,
+      "attribute_loss": 0.017476122549176215,
+      "category_accuracy": 0.4271,
+      "category_macro_f1": 0.08063051965250179,
+      "attribute_micro_f1": 0.009630962424314821,
+      "attribute_macro_f1": 0.0005976485369816964
+    }
+  }
+]

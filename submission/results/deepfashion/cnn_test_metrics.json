@@ -1,0 +1,17 @@
+{
+  "loss": 1.9842813135147095,
+  "category_loss": 1.9668052538871765,
+  "attribute_loss": 0.017476058641076087,
+  "category_accuracy": 0.42415,
+  "category_macro_f1": 0.08016094733848357,
+  "attribute_micro_f1": 0.009621139573856834,
+  "attribute_macro_f1": 0.0005656393375354965,
+  "model": "cnn",
+  "run_name": "cnn",
+  "checkpoint_epoch": 3,
+  "test_split": "official DeepFashion test partition",
+  "test_samples": 40000,
+  "device": "cuda",
+  "category_count": 50,
+  "attribute_count": 1000
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 1.9997432634448522,
+      "category_loss": 1.977102058072217,
+      "attribute_loss": 0.022641205202566506,
+      "category_accuracy": 0.4204768141017675,
+      "category_macro_f1": 0.09932615812156154,
+      "attribute_micro_f1": 0.001631193840201344,
+      "attribute_macro_f1": 0.0007538454784571815
+    },
+    "validation": {
+      "loss": 1.8136466702938079,
+      "category_loss": 1.794902237010002,
+      "attribute_loss": 0.01874443116262555,
+      "category_accuracy": 0.462975,
+      "category_macro_f1": 0.11856320372924331,
+      "attribute_micro_f1": 0.001325410990368178,
+      "attribute_macro_f1": 0.00017783908077422311
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 1.797893070412036,
+      "category_loss": 1.7788676147420552,
+      "attribute_loss": 0.019025456173803457,
+      "category_accuracy": 0.46703023582606035,
+      "category_macro_f1": 0.12630998878665778,
+      "attribute_micro_f1": 0.003130235555237345,
+      "attribute_macro_f1": 0.0004868913419867209
+    },
+    "validation": {
+      "loss": 1.7263439041137696,
+      "category_loss": 1.7079276058912278,
+      "attribute_loss": 0.018416297855228185,
+      "category_accuracy": 0.49125,
+      "category_macro_f1": 0.1370566922762272,
+      "attribute_micro_f1": 0.003218045112781955,
+      "attribute_macro_f1": 0.00047760276879153985
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 1.7328994008898138,
+      "category_loss": 1.714215423573756,
+      "attribute_loss": 0.01868397695204342,
+      "category_accuracy": 0.4843802277007198,
+      "category_macro_f1": 0.13913816459249936,
+      "attribute_micro_f1": 0.005078993061758212,
+      "attribute_macro_f1": 0.0007215858955961017
+    },
+    "validation": {
+      "loss": 1.6762391801595689,
+      "category_loss": 1.6569495406389236,
+      "attribute_loss": 0.019289641273766756,
+      "category_accuracy": 0.507525,
+      "category_macro_f1": 0.14776310882736735,
+      "attribute_micro_f1": 0.007156813570995441,
+      "attribute_macro_f1": 0.001047015130257053
+    }
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "loss": 1.6855121662139894,
+  "category_loss": 1.6662393802881241,
+  "attribute_loss": 0.019272788321971893,
+  "category_accuracy": 0.5035,
+  "category_macro_f1": 0.15315012721958918,
+  "attribute_micro_f1": 0.007262414752905341,
+  "attribute_macro_f1": 0.001031254468087607,
+  "model": "mlp",
+  "run_name": "mlp",
+  "checkpoint_epoch": 3,
+  "test_split": "official DeepFashion test partition",
+  "test_samples": 40000,
+  "device": "cuda",
+  "category_count": 50,
+  "attribute_count": 1000
+}

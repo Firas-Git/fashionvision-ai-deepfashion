@@ -1,0 +1,86 @@
+{
+  "model": "CNN",
+  "checkpoint": "models/cnn_best.pt (read only)",
+  "note": "Small illustrative smoke test, not a representative OOD benchmark.",
+  "results": [
+    {
+      "case": "sneaker",
+      "expected_ui_result": "Sneaker",
+      "actual_ui_result": "Sneaker",
+      "supported": true,
+      "confidence": 0.9850506782531738,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 0.494658499956131,
+      "rejection_reasons": []
+    },
+    {
+      "case": "dress",
+      "expected_ui_result": "Dress",
+      "actual_ui_result": "Dress",
+      "supported": true,
+      "confidence": 0.993529736995697,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 0.6727935075759888,
+      "rejection_reasons": []
+    },
+    {
+      "case": "bag",
+      "expected_ui_result": "Bag",
+      "actual_ui_result": "Bag",
+      "supported": true,
+      "confidence": 1.0,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 0.7920758724212646,
+      "rejection_reasons": []
+    },
+    {
+      "case": "dog",
+      "expected_ui_result": "Unknown / Unsupported Image",
+      "actual_ui_result": "Unknown / Unsupported Image",
+      "supported": false,
+      "confidence": 0.5823119282722473,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 3.846848487854004,
+      "rejection_reasons": [
+        "low softmax confidence",
+        "outside the validation feature range"
+      ]
+    },
+    {
+      "case": "car",
+      "expected_ui_result": "Unknown / Unsupported Image",
+      "actual_ui_result": "Unknown / Unsupported Image",
+      "supported": false,
+      "confidence": 0.7565428614616394,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 1.9675312042236328,
+      "rejection_reasons": [
+        "outside the validation feature range"
+      ]
+    },
+    {
+      "case": "landscape",
+      "expected_ui_result": "Unknown / Unsupported Image",
+      "actual_ui_result": "Unknown / Unsupported Image",
+      "supported": false,
+      "confidence": 0.9535812139511108,
+      "confidence_threshold": 0.5902812063694,
+      "feature_distance": 1.4885659217834473,
+      "rejection_reasons": [
+        "outside the validation feature range"
+      ]
+    },
+    {
+      "case": "blank",
+      "expected_ui_result": "Unsupported Image",
+      "actual_ui_result": "Unknown / Unsupported Image",
+      "supported": false,
+      "confidence": null,
+      "confidence_threshold": null,
+      "feature_distance": null,
+      "rejection_reasons": [
+        "The image is blank or has too little visual detail."
+      ]
+    }
+  ]
+}
